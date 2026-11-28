@@ -420,6 +420,7 @@ footer .studs{background-color:#171a1e}
 .foot a{display:block;text-decoration:none;font-size:.92rem;padding:4px 0}.foot a:hover{color:var(--yellow)}
 .foot-note{border-top:1px solid rgba(255,255,255,.12);padding:20px 0;font-size:.82rem;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;padding:56px 0 64px}.hero-news{margin:0 auto;max-width:100%}.events,.news,.benefits{grid-template-columns:1fr}.join{grid-template-columns:1fr;padding:36px 28px}.foot{grid-template-columns:1fr 1fr}nav.menu{display:none;position:absolute;top:68px;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);flex-direction:column;padding:12px 24px 20px}nav.menu.open{display:flex}.menu-btn{display:block}}
+<style>@media(max-width:768px){#pasakumi>div>div[style*="grid-template-columns:1fr 1fr"]{grid-template-columns:1fr !important}#pasakumi>div>div>div:last-child{order:-1}}@media(max-width:480px){#countdown{font-size:32px}}</style>
 </style>
 </head>
 <body>
@@ -457,14 +458,22 @@ footer .studs{background-color:#171a1e}
 <div class="events">
 <article class="event-card"><div class="date-brick"><div class="d">31</div><div class="m" data-lv="Jūl" data-en="Jul">Jūl</div></div><div><h3 data-lv="MOC konkurss: Animals Series 28" data-en="MOC contest: Animals Series 28">MOC konkurss: Animals Series 28</h3><p data-lv="Būvē savu dzīvnieku modeli (My Own Creation) un piedalies konkursā par LEGO balvām." data-en="Build your own animal model (My Own Creation) and compete for LEGO prizes.">Būvē savu dzīvnieku modeli (My Own Creation) un piedalies konkursā par LEGO balvām.</p><span class="tag" data-lv="Konkurss" data-en="Contest">Konkurss</span></div></article>
 <article class="event-card"><div class="date-brick"><div class="d">12</div><div class="m" data-lv="Dec" data-en="Dec">Dec</div></div><div><h3>Wintercon XI</h3><p data-lv="LatLUG stends ar biedru būvēm gada lielākajā ziemas popkultūras festivālā Rīgā." data-en="The LatLUG stand with member builds at Riga's biggest winter pop-culture festival.">LatLUG stends ar biedru būvēm gada lielākajā ziemas popkultūras festivālā Rīgā.</p><span class="tag" data-lv="Izstāde" data-en="Exhibition">Izstāde</span></div></article>
-</div></div></section>
+</div><div style="padding:24px;background:#f5f5f5;border-radius:12px;position:sticky;top:20px;height:fit-content"><h3 style="font-size:14px;font-weight:600;text-align:center;margin:0 0 16px;color:#22252A">Jūlijs 2026</h3><div id="mini-calendar" style="font-family:monospace;font-size:11px;white-space:pre;line-height:1.4;margin-bottom:20px;text-align:center">Loading...</div><div style="border-top:1px solid #ddd;padding-top:16px"><div style="font-size:12px;font-weight:600;text-align:center;margin-bottom:8px">Nākamais pasākums</div><div id="countdown" style="font-size:48px;font-weight:700;color:#D85A30;text-align:center">--</div><div id="countdown-label" style="font-size:11px;color:#666;text-align:center;margin-top:4px">dienas</div></div></div></div></div></div></section>
 
 <section id="jaunumi" class="news-bg"><div class="wrap"><div class="sec-head"><h2 data-lv="Jaunumi" data-en="News">Jaunumi</h2><a class="sec-link" href="#" data-lv="Viss arhīvs →" data-en="Full archive →">Viss arhīvs →</a></div>
 <div class="news">
 <a class="news-card" href="#"><div class="thumb t1"><span class="ph">MOC konkurss</span></div><div class="news-body"><time data-lv="2026. gada 3. jūlijs" data-en="3 July 2026">2026. gada 3. jūlijs</time><h3 data-lv="Izsludināts MOC būves konkurss" data-en="MOC building contest announced">Izsludināts MOC būves konkurss</h3><span class="read-more" data-lv="Lasīt vairāk" data-en="Read more">Lasīt vairāk</span></div></a>
 <a class="news-card" href="#"><div class="thumb t2"><span class="ph">Wintercon X</span></div><div class="news-body"><time data-lv="2026. gada 5. janvāris" data-en="5 January 2026">2026. gada 5. janvāris</time><h3 data-lv="LatLUG piedalījās Wintercon X" data-en="LatLUG at Wintercon X">LatLUG piedalījās Wintercon X</h3><span class="read-more" data-lv="Lasīt vairāk" data-en="Read more">Lasīt vairāk</span></div></a>
 <a class="news-card" href="#"><div class="thumb t3"><span class="ph">UniCon 2025</span></div><div class="news-body"><time data-lv="2025. gada 18. augusts" data-en="18 August 2025">2025. gada 18. augusts</time><h3 data-lv="Atskats: UniCon 2025" data-en="Recap: UniCon 2025">Atskats: UniCon 2025</h3><span class="read-more" data-lv="Lasīt vairāk" data-en="Read more">Lasīt vairāk</span></div></a>
-</div></div></section>
+</div></div>
+<div class="fb-feed" style="margin-top:48px;text-align:center">
+<h3 style="font-family:'Bricolage Grotesque',sans-serif;font-size:24px;margin:0 0 8px" data-lv="Jaunākais mūsu Facebook lapā" data-en="Latest from our Facebook page">Jaunākais mūsu Facebook lapā</h3>
+<p style="margin:0 0 20px;opacity:.75" data-lv="Ieraksti atjaunojas automātiski." data-en="Posts update automatically.">Ieraksti atjaunojas automātiski.</p>
+<div style="display:inline-block;width:100%;max-width:500px;border-radius:14px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.12);background:#fff">
+<iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2FLatLUG&tabs=timeline&width=500&height=640&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=false" title="LatLUG Facebook" width="500" height="640" style="border:none;overflow:hidden;width:100%;display:block" scrolling="no" frameborder="0" allowfullscreen="true" loading="lazy" allow="clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+</div>
+</div>
+</section>
 
 <section id="priekšrocibas"><div class="wrap"><div class="sec-head"><h2 data-lv="Ko dod LatLUG biedrība?" data-en="What does LatLUG offer?">Ko dod LatLUG biedrība?</h2></div>
 <div class="benefits">
@@ -497,6 +506,7 @@ footer .studs{background-color:#171a1e}
 .draugi-hero .sec-head h2{color:#fff}
 .draugi-hero .partner{border-color:transparent;transition:transform .2s,box-shadow .2s}
 .draugi-hero .partner:hover{transform:translateY(-3px);box-shadow:0 6px 16px rgba(0,0,0,.25)}
+<style>@media(max-width:768px){#pasakumi>div>div[style*="grid-template-columns:1fr 1fr"]{grid-template-columns:1fr !important}#pasakumi>div>div>div:last-child{order:-1}}@media(max-width:480px){#countdown{font-size:32px}}</style>
 </style>
 <script>
 (function(){var C=["#FF6B6B","#4ECDC4","#FFD93D","#95E1D3","#F38181","#AA96DA","#FCBAD3","#A8D8EA","#FF8C42","#F18F01","#6BCB77","#4D96FF"];function L(h){var x=h.slice(1);return(parseInt(x.substr(0,2),16)*299+parseInt(x.substr(2,2),16)*587+parseInt(x.substr(4,2),16)*114)/1000}var s=C.slice().sort(function(){return Math.random()-.5});document.querySelectorAll(".draugi-hero .partner").forEach(function(e,i){var c=s[i%s.length];e.style.background=c;e.style.color=L(c)>135?"#22252A":"#fff"});})();
@@ -524,4 +534,10 @@ let lang='lv';function setLang(l){lang=l;document.documentElement.lang=l;documen
   });
 })();
 </script>
-</body></html>
+<script>
+(function(){const now=new Date(),y=now.getFullYear(),m=now.getMonth(),mnames=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'],dow=['Su','Mo','Tu','We','Th','Fr','Sa'];let d=new Date(y,m,1),cal=mnames[m]+' '+y+'\n'+dow.join(' ')+'\n';for(let i=0;i<d.getDay();i++)cal+='   ';const lastDay=new Date(y,m+1,0).getDate();for(let i=1;i<=lastDay;i++){const isToday=i===now.getDate()?'['+String(i).padStart(2,' ')+']':String(i).padStart(2,' ');cal+=isToday;if((i+d.getDay())%7===0&&i<lastDay)cal+='\n';else cal+=' '}document.getElementById('mini-calendar').textContent=cal;const next=new Date(2026,6,31),msPerDay=24*60*60*1000;let daysLeft=Math.ceil((next-now)/msPerDay);if(daysLeft>0){document.getElementById('countdown').textContent=daysLeft;document.getElementById('countdown-label').textContent='dienas līdz MOC'}else{const n2=new Date(2026,11,12);daysLeft=Math.ceil((n2-now)/msPerDay);document.getElementById('countdown').textContent=daysLeft>0?daysLeft:'0';document.getElementById('countdown-label').textContent='dienas līdz Wintercon'}})();
+</script>
+<script>(function(){const now=new Date(),y=now.getFullYear(),m=now.getMonth(),mnames=["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"],dow=["Su","Mo","Tu","We","Th","Fr","Sa"];let d=new Date(y,m,1),cal=mnames[m]+" "+y+"
+"+dow.join(" ")+"
+";for(let i=0;i<d.getDay();i++)cal+="   ";const lastDay=new Date(y,m+1,0).getDate();for(let i=1;i<=lastDay;i++){const isToday=i===now.getDate()?"["+String(i).padStart(2," ")+"]":String(i).padStart(2," ");cal+=isToday;if((i+d.getDay())%7===0&&i<lastDay)cal+="
+";else cal+=" "}document.getElementById("mini-calendar").textContent=cal;const next=new Date(2026,6,31),msPerDay=24*60*60*1000;let daysLeft=Math.ceil((next-now)/msPerDay);if(daysLeft>0){document.getElementById("countdown").textContent=daysLeft;document.getElementById("countdown-label").textContent="dienas līdz MOC konkurss"}else{const n2=new Date(2026,11,12);daysLeft=Math.ceil((n2-now)/msPerDay);document.getElementById("countdown").textContent=daysLeft>0?daysLeft:"0";document.getElementById("countdown-label").textContent="dienas līdz Wintercon"}})();</script></body></html>
