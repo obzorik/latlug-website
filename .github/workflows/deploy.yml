@@ -11,9 +11,12 @@ jobs:
     steps:
       - name: Deploy to Hetzner
         env:
-          SERVER_PASS: ${{ secrets.SERVER_PASS }}
+          SSH_KEY: ${{ secrets.SSH_KEY }}
         run: |
-          sudo apt-get install -y sshpass
-          sshpass -p "$SERVER_PASS" ssh -o StrictHostKeyChecking=no \
-            -o UserKnownHostsFile=/dev/null \
-            root@65.21.152.243 "latlug-deploy"
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          # key is restricted on the server to run only latlug-deploy
+          ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes \
+            -o StrictHostKeyChecking=accept-new \
+            root@65.21.152.243 latlug-deploy
